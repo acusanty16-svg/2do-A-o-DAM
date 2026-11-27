@@ -1,0 +1,38 @@
+# Excluir PMDM (tiene su propio repositorio para evitar rutas no-ASCII en Android/Windows)
+Programación Multimedia Y Dispositivos Móviles - AS/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Java / Maven / Gradle
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+build/
+.gradle/
+
+# Bases de datos locales generadas en ejecución
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Dart / Flutter
+.dart_tool/
+.packages
+
+# IDEs y editores
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
