@@ -1,6 +1,10 @@
 # Excluir PMDM (tiene su propio repositorio para evitar rutas no-ASCII en Android/Windows)
 Programación Multimedia Y Dispositivos Móviles - AS/
 
+# Excluir JDKs locales descargados por accidente
+oracleJdk-*/
+**/oracleJdk-*/
+
 # Entorno y secretos
 .env
 .env.*

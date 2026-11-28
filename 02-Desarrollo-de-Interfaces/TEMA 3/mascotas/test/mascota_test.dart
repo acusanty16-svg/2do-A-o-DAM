@@ -1,4 +1,4 @@
-import 'package:mascota/mascota.dart';
+import 'package:mascotas/mascota.dart';
 import 'package:test/test.dart';
 
 void main() {
