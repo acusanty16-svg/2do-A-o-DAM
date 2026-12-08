@@ -1,34 +1,38 @@
-class Mascota {
-  int _id;
+import 'package:mascotas/models/entidad.dart';
+
+class Mascota extends Entidad {
   String _nombre;
-  String _especie;
-  int _edad;
-  double _precio;
-  bool _disponible;
+  final String _especie;
+  final int _edad;
+  final double _precio;
+  final bool _disponible;
+  final String? _observaciones;
 
   Mascota(
-    this._id,
+    super.id,
     this._nombre,
     this._especie,
     this._edad,
     this._precio,
     this._disponible,
+    this._observaciones,
   );
 
-  Mascota.vacia()
-    : _id = 0,
-      _nombre = '',
+  Mascota.vacia(super.id)
+    : _nombre = '',
       _especie = '',
       _edad = 0,
       _precio = 0.0,
-      _disponible = false;
+      _disponible = false,
+      _observaciones = null;
 
-  int get id => _id;
+  int get id => super.id;
   String get nombre => _nombre;
   String get especie => _especie;
   int get edad => _edad;
   double get precio => _precio;
   bool get disponible => _disponible;
+  String? get observaciones => _observaciones;
 
   set nombre(String valor) {
     if (valor.isNotEmpty) {
@@ -42,6 +46,7 @@ class Mascota {
 
   @override
   String toString() {
-    return '$nombre ($especie)';
+    var obs = _observaciones ?? "Sin observaciones";
+    return '$nombre ($especie) - $obs';
   }
 }
